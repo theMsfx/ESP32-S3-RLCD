@@ -1,0 +1,20 @@
+# Secrets
+secrets.h
+
+# Local tooling / build output
+tools/
+build/
+*.bin
+*.elf
+
+# Agent / planning documents (not published)
+[Aa][Gg][Ee][Nn][Tt].md
+[Aa][Gg][Ee][Nn][Tt][Ss].md
+[Cc][Ll][Aa][Uu][Dd][Ee].md
+[Bb][Aa][Cc][Kk][Ll][Oo][Gg].md
+[Ss][Pp][Ee][Cc].md
+[Pp][Ll][Aa][Nn].md
+[Pp][Rr][Dd].md
+[Ll][Ee][Aa][Rr][Nn][Ii][Nn][Gg].md
+[Tt][Oo][Dd][Oo].md
+.claude/
